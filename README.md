@@ -53,6 +53,17 @@ npx skills update -g
 - `debt-scan`: produce a prioritized technical debt report.
 - `changelog`: generate human-readable changelog entries from git history.
 
+## Notion (via [marknotion](https://github.com/li3p/marknotion))
+
+These skills bridge code and Notion knowledge bases. They invoke the
+`marknotion` CLI through `uvx`, so no install is needed — only a
+`NOTION_TOKEN` environment variable and an integration connected to the
+target pages.
+
+- `notion-publish`: push a local Markdown file to a Notion page.
+- `notion-pull`: export a Notion page to local Markdown.
+- `notion-search`: find Notion pages or databases by query.
+
 ## Source
 
 Inspired by:
