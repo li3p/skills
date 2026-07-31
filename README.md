@@ -64,6 +64,19 @@ target pages.
 - `notion-pull`: export a Notion page to local Markdown.
 - `notion-search`: find Notion pages or databases by query.
 
+## K-12 Education
+
+- `find-k12-standards`: find and verify authoritative U.S. K-12 academic
+  standard codes through the Learning Commons Knowledge Graph. Semantic topic
+  search requires a `LEARNING_COMMONS_API_KEY` from the
+  [Learning Commons Platform](https://platform.learningcommons.org/).
+
+Install it globally for Codex:
+
+```bash
+npx skills add git@github.com:li3p/skills.git --skill find-k12-standards -g -a codex
+```
+
 ## Source
 
 Inspired by:

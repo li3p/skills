@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find K-12 Standards"
+  short_description: "Find authoritative US K-12 standard codes by topic"
+  default_prompt: "Use $find-k12-standards to find authoritative US K-12 standard codes for a teaching topic."
